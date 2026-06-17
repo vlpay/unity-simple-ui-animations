@@ -1,0 +1,21 @@
+{
+    "name": "AnimatedUI",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "VContainer",
+        "UniTask.DOTween",
+        "DOTweenPro.Scripts",
+        "DOTween.Modules",
+        "DOTweenPro.EditorScripts"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
